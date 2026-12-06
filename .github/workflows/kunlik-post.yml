@@ -1,0 +1,37 @@
+name: Kunlik postlar
+
+on:
+  schedule:
+    - cron: "47 3 * * *"   # 08:47 Toshkent — ertalabki postlar
+    - cron: "47 13 * * *"  # 18:47 Toshkent — kechki postlar
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "ertalab yoki kechqurun"
+        required: true
+        default: ertalab
+        type: choice
+        options: [ertalab, kechqurun]
+      sana:
+        description: "Sana (YYYY-MM-DD), bo'sh qolsa — bugun"
+        required: false
+  push:
+    paths: [kontent.json, post.py]
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kontentni tekshirish
+        run: TEKSHIRUV=1 python3 post.py
+
+      - name: Kanalga yuborish
+        if: github.event_name != 'push'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SLOT: ${{ inputs.slot || (github.event.schedule == '47 3 * * *' && 'ertalab' || 'kechqurun') }}
+          SANA: ${{ inputs.sana }}
+        run: python3 post.py

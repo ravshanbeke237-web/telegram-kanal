@@ -1,0 +1,206 @@
+{
+  "boshlanish": "2026-12-07",
+  "haftalar": [
+    {
+      "mavzu": "Hujayra tuzilishi",
+      "kunlar": {
+        "dushanba": {
+          "ertalab": [
+            {
+              "tur": "matn",
+              "matn": "📚 <b>HAFTA MAVZUSI: HUJAYRA</b>\n\nHujayra — tirik organizmlarning eng kichik tuzilish va funksional birligi.\n\n🔬 <b>Hujayra nazariyasi tarixi:</b>\n• <b>1665</b> — Robert Guk po'kak kesmasini mikroskopda ko'rib, «hujayra» atamasini kiritdi\n• <b>1838–1839</b> — M. Shleyden (o'simliklar) va T. Shvann (hayvonlar) hujayra nazariyasini yaratdi\n• <b>1855</b> — R. Virxov: «Har bir hujayra hujayradan hosil bo'ladi»\n\n📌 Bu hafta: organoidlar, ularning vazifalari, prokariot va eukariot farqlari.\n\nKechqurun — birinchi tez quiz! ⚡"
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "quiz",
+              "savol": "⚡ «Hujayra» atamasini fanga kim kiritgan?",
+              "variantlar": ["Robert Guk", "Antoni van Levenguk", "Teodor Shvann", "Rudolf Virxov"],
+              "togri": 0,
+              "izoh": "1665-yilda Robert Guk po'kak kesmasidagi kataklarni «cell» (hujayra) deb atagan."
+            },
+            {
+              "tur": "quiz",
+              "savol": "⚡ Hujayraning «energetik stansiyasi» qaysi organoid?",
+              "variantlar": ["Mitoxondriya", "Ribosoma", "Golji apparati", "Lizosoma"],
+              "togri": 0,
+              "izoh": "Mitoxondriyada hujayra nafasi jarayonida ATF sintezlanadi."
+            },
+            {
+              "tur": "quiz",
+              "savol": "⚡ Oqsil sintezi hujayraning qaysi qismida boradi?",
+              "variantlar": ["Ribosomada", "Lizosomada", "Vakuolada", "Sentriolada"],
+              "togri": 0,
+              "izoh": "Ribosomalar mRNK dagi ma'lumot asosida aminokislotalardan oqsil yig'adi."
+            }
+          ]
+        },
+        "seshanba": {
+          "ertalab": [
+            {
+              "tur": "quiz",
+              "savol": "⚡ Qaysi organoid faqat o'simlik hujayrasida bo'ladi?",
+              "variantlar": ["Xloroplast", "Mitoxondriya", "Ribosoma", "Golji apparati"],
+              "togri": 0,
+              "izoh": "Xloroplastlarda fotosintez boradi. Hayvon hujayrasida xloroplast bo'lmaydi."
+            },
+            {
+              "tur": "quiz",
+              "savol": "⚡ Prokariot hujayrada nima bo'lmaydi?",
+              "variantlar": ["Shakllangan yadro", "Ribosoma", "Sitoplazmatik membrana", "DNK"],
+              "togri": 0,
+              "izoh": "Prokariotlarda (bakteriyalarda) DNK sitoplazmada erkin joylashadi — yadro qobig'i yo'q."
+            },
+            {
+              "tur": "quiz",
+              "savol": "⚡ Lizosomaning asosiy vazifasi nima?",
+              "variantlar": ["Hujayra ichida hazm qilish", "Fotosintez", "Oqsil sintezi", "Hujayra bo'linishi"],
+              "togri": 0,
+              "izoh": "Lizosomada gidrolitik fermentlar bor — ular moddalarni va eskirgan organoidlarni parchalaydi."
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "matn",
+              "matn": "💡 <b>BILASIZMI?</b>\n\n🔹 Odam organizmida taxminan <b>37 trillion</b> hujayra bor.\n\n🔹 Odamdagi eng uzun hujayra — <b>neyron</b>. Orqa miyadan oyoq barmog'igacha boradigan nerv hujayrasining o'sig'i 1 metrga yetishi mumkin.\n\n🔹 Eng katta yakka hujayra — <b>tuyaqush tuxumining sarig'i</b>.\n\n🔹 Sut emizuvchilarning yetuk <b>eritrotsitlarida yadro yo'q</b> — shu tufayli ularga ko'proq gemoglobin sig'adi.\n\nErtaga — muhim terminlar lug'ati 📖"
+            }
+          ]
+        },
+        "chorshanba": {
+          "ertalab": [
+            {
+              "tur": "matn",
+              "matn": "📖 <b>TERMINLAR LUG'ATI: ORGANOIDLAR</b>\n\n<b>Endoplazmatik to'r (EPT)</b>\n• Donador (g'adir-budur) — yuzasida ribosomalar bor, oqsil sintezlaydi\n• Silliq — lipid va uglevodlar sintezi\n\n<b>Golji apparati</b> — moddalarni to'playdi, qayta ishlaydi, «qadoqlaydi»; lizosomalarni hosil qiladi\n\n<b>Hujayra markazi (sentriolalar)</b> — hayvon hujayrasi bo'linishida duk iplarini hosil qiladi\n\n<b>Vakuola</b> — o'simlik hujayrasida hujayra shirasi bilan to'la yirik bo'shliq\n\n<b>Xromatin</b> — yadrodagi DNK va oqsil kompleksi; bo'linishda xromosomalarga aylanadi\n\n✍️ Saqlab qo'ying — testda albatta kerak bo'ladi!"
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "quiz",
+              "savol": "⚡ Donador EPT yuzasida nima joylashgan?",
+              "variantlar": ["Ribosomalar", "Lizosomalar", "Xloroplastlar", "Sentriolalar"],
+              "togri": 0,
+              "izoh": "Ribosomalar tufayli donador EPT g'adir-budur ko'rinadi va oqsil sintezida qatnashadi."
+            },
+            {
+              "tur": "quiz",
+              "savol": "⚡ Qaysi organoidda membrana yo'q?",
+              "variantlar": ["Ribosoma", "Mitoxondriya", "Lizosoma", "Golji apparati"],
+              "togri": 0,
+              "izoh": "Ribosoma va hujayra markazi membranasiz organoidlar hisoblanadi."
+            }
+          ]
+        },
+        "payshanba": {
+          "ertalab": [
+            {
+              "tur": "matn",
+              "matn": "📝 <b>DTM USLUBIDAGI SAVOLLAR</b>\n\nQuyidagi savollar milliy sertifikat testlari formatida. Javobni belgilang, keyin izohni o'qing 👇"
+            },
+            {
+              "tur": "quiz",
+              "savol": "Qaysi organoidlar o'z DNKsiga ega?\n1) mitoxondriya  2) ribosoma  3) xloroplast  4) lizosoma",
+              "variantlar": ["1, 3", "1, 2", "2, 4", "3, 4"],
+              "togri": 0,
+              "izoh": "Mitoxondriya va xloroplast yarim avtonom: o'z DNKsi va ribosomalari bor."
+            },
+            {
+              "tur": "quiz",
+              "savol": "Ikki membranali organoidlar juftini toping.",
+              "variantlar": ["Mitoxondriya, xloroplast", "Lizosoma, vakuola", "Ribosoma, sentriola", "Golji apparati, EPT"],
+              "togri": 0,
+              "izoh": "Mitoxondriya va xloroplast (yadro ham) ikki membranali. Lizosoma, Golji, EPT — bir membranali."
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "matn",
+              "matn": "💡 <b>BILASIZMI?</b>\n\n🧬 Mitoxondriyalar o'z DNKsiga ega va avlodga asosan <b>ona orqali</b> o'tadi. Shuning uchun olimlar mitoxondrial DNK yordamida ona tomondan qarindoshlikni o'rganadi.\n\n🦠 Simbiogenez nazariyasiga ko'ra, mitoxondriya va xloroplastlar qadimda eukariot hujayra ichiga kirib qolgan <b>bakteriyalardan</b> kelib chiqqan. Dalil: ularning o'z halqasimon DNKsi va bakteriyalarnikiga o'xshash ribosomalari bor.\n\nErtaga — 5 savollik quiz marafoni! 🏃"
+            }
+          ]
+        },
+        "juma": {
+          "ertalab": [
+            {
+              "tur": "matn",
+              "matn": "🏃 <b>QUIZ MARAFONI — 5 SAVOL</b>\n\nO'zingizni sinang! Nechta to'g'ri topganingizni izohda yozing 👇"
+            },
+            {
+              "tur": "quiz",
+              "savol": "1/5. Hujayra markazi (sentriolalar) qaysi jarayonda qatnashadi?",
+              "variantlar": ["Bo'linish duk iplarini hosil qilishda", "Fotosintezda", "Hujayra nafasida", "Oqsil sintezida"],
+              "togri": 0,
+              "izoh": "Sentriolalar hayvon hujayrasi bo'linishida duk iplarini hosil qilib, xromosomalar ajralishini ta'minlaydi."
+            },
+            {
+              "tur": "quiz",
+              "savol": "2/5. O'simlik hujayra devori asosan qaysi moddadan iborat?",
+              "variantlar": ["Sellyuloza", "Xitin", "Glikogen", "Mureyn"],
+              "togri": 0,
+              "izoh": "O'simlik hujayra devori sellyulozadan, zamburug'larniki xitindan, bakteriyalarniki mureyndan iborat."
+            },
+            {
+              "tur": "quiz",
+              "savol": "3/5. Zamburug'larning hujayra devori qaysi moddadan tuzilgan?",
+              "variantlar": ["Xitin", "Sellyuloza", "Mureyn", "Pektin"],
+              "togri": 0,
+              "izoh": "Xitin — zamburug' hujayra devori va bo'g'imoyoqlilar tashqi skeletining asosi."
+            },
+            {
+              "tur": "quiz",
+              "savol": "4/5. Hayvon hujayrasida zaxira uglevod qaysi?",
+              "variantlar": ["Glikogen", "Kraxmal", "Sellyuloza", "Xitin"],
+              "togri": 0,
+              "izoh": "Hayvon va zamburug'larda glikogen, o'simliklarda kraxmal zaxira uglevod hisoblanadi."
+            },
+            {
+              "tur": "quiz",
+              "savol": "5/5. «Har bir hujayra hujayradan hosil bo'ladi» degan fikr kimga tegishli?",
+              "variantlar": ["Rudolf Virxov", "Teodor Shvann", "Matias Shleyden", "Robert Guk"],
+              "togri": 0,
+              "izoh": "1855-yilda R. Virxov hujayra nazariyasini shu muhim qoida bilan to'ldirgan."
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "sorovnoma",
+              "savol": "📊 Bu haftaning savollari siz uchun qanday bo'ldi?",
+              "variantlar": ["😎 Oson", "🙂 O'rtacha", "😅 Qiyin", "🤯 Juda qiyin"]
+            }
+          ]
+        },
+        "shanba": {
+          "ertalab": [
+            {
+              "tur": "matn",
+              "matn": "🗂 <b>HAFTA XULOSASI: ORGANOID → VAZIFA</b>\n\n⚡ Mitoxondriya — ATF sintezi (2 membrana, o'z DNKsi)\n🌿 Xloroplast — fotosintez (2 membrana, o'z DNKsi)\n🧱 Ribosoma — oqsil sintezi (membranasiz)\n🔄 Donador EPT — oqsil sintezi va tashish\n🧈 Silliq EPT — lipid, uglevod sintezi\n📦 Golji — to'plash, qadoqlash, lizosoma hosil qilish\n♻️ Lizosoma — hujayra ichida hazm qilish\n🎯 Sentriola — bo'linish duk iplari (membranasiz)\n💧 Vakuola — hujayra shirasi (o'simlikda yirik)\n\n🧱 Hujayra devori: o'simlik — sellyuloza, zamburug' — xitin, bakteriya — mureyn\n\n📌 Saqlab qo'ying va do'stlaringizga ulashing!"
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "quiz",
+              "savol": "🔥 QIYIN SAVOL: Quyidagi hujayralardan qaysi birida yadro bo'lmaydi?",
+              "variantlar": ["Odamning yetuk eritrotsiti", "Neyron", "Leykotsit", "Jigar hujayrasi (gepatotsit)"],
+              "togri": 0,
+              "izoh": "Sut emizuvchilarning yetuk eritrotsitlari yadrosini yo'qotadi — kislorod tashish uchun joy ko'proq."
+            }
+          ]
+        },
+        "yakshanba": {
+          "ertalab": [
+            {
+              "tur": "matn",
+              "matn": "🎯 <b>YAKSHANBA MASLAHATI</b>\n\nMilliy sertifikatga tayyorgarlikda eng ko'p yordam beradigan odatlar:\n\n1️⃣ Har kuni oz-ozdan — kuniga 30–40 daqiqa, haftada bir marta 5 soatdan samaraliroq\n2️⃣ Xato qilgan savollaringizni alohida daftarga yozing va haftada bir qayta ishlang\n3️⃣ Jadvallar tuzing: organoid → vazifa, modda → qayerda uchraydi\n4️⃣ Vaqtga qarab test yeching — imtihonda vaqt ham muhim\n\n💪 Bir haftada hujayra mavzusini takrorladik. Ertadan yangi mavzu!"
+            }
+          ],
+          "kechqurun": [
+            {
+              "tur": "sorovnoma",
+              "savol": "🗳 Keyingi hafta qaysi mavzuni o'rganamiz?",
+              "variantlar": ["Hujayra bo'linishi (mitoz, meyoz)", "Fotosintez", "Genetika asoslari", "Odam anatomiyasi"]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

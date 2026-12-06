@@ -1,11 +1,8 @@
 name: Telegram xabarnoma
 
+# Faqat qo'lda sinov uchun (Actions -> Run workflow).
+# Commit xabarlari kanal obunachilariga chiqmasligi uchun push o'chirilgan.
 on:
-  push:
-  pull_request:
-    types: [opened, closed]
-  issues:
-    types: [opened]
   workflow_dispatch:
 
 jobs:
