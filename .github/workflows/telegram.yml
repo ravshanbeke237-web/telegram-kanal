@@ -1,0 +1,31 @@
+name: Telegram xabarnoma
+
+on:
+  push:
+  pull_request:
+    types: [opened, closed]
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Telegram'ga yuborish
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEXT: |
+            📦 ${{ github.repository }}
+            👤 ${{ github.actor }}
+            🔔 Hodisa: ${{ github.event_name }}
+            🌿 Branch: ${{ github.ref_name }}
+            📝 ${{ github.event.head_commit.message || github.event.pull_request.title || github.event.issue.title }}
+            🔗 ${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}
+        run: |
+          RESP=$(curl -s -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT_ID}" \
+            --data-urlencode "text=${TEXT}")
+          echo "$RESP"
+          echo "$RESP" | grep -q '"ok":true' || { echo "❌ Telegram xatosi"; exit 1; }
